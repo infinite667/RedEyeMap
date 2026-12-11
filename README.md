@@ -1,5 +1,7 @@
 # RedEyeMap
 
+> A menu-driven Nmap interface for organizing authorized network scans and service-enumeration workflows.
+
 **RedEyeMap** is an advanced, interactive extension and wrapper for `Nmap`. It is designed to simplify complex network scanning, service enumeration, and vulnerability testing through a sleek, menu-driven interface.
 
 *Author: infinite667*
