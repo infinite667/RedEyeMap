@@ -17,15 +17,15 @@
 - [Features](#features)
 - [Requirements](#requirements)
 - [Usage](#usage)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A menu-driven Nmap interface for organizing authorized network scans and service-enumeration workflows.
 
 **RedEyeMap** is an advanced, interactive extension and wrapper for `Nmap`. It is designed to simplify complex network scanning, service enumeration, and vulnerability testing through a sleek, menu-driven interface.
-
-
 
 ## Features
 
@@ -60,6 +60,8 @@ Once launched, follow the interactive terminal menus to select your target IP an
 ---
 **Disclaimer**: This tool is for educational purposes and authorized auditing only. Usage of RedEyeMap for attacking targets without prior mutual consent is illegal. It is the end user's responsibility to obey all applicable local, state, and federal laws.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
