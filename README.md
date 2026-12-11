@@ -1,4 +1,4 @@
-# RedEyeMap
+<h1 align="center">RedEyeMap</h1>
 
 <div align="center">
 
